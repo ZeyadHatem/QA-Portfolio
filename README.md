@@ -43,6 +43,26 @@ Full QA cycle on an Android app for finding services in Egypt's new cities (AIM 
 | **Tools** | Postman · JMeter · JIRA · Android |
 | **Video** | [▶ Project walkthrough](https://drive.google.com/file/d/1yIW4JJjrsfS21NBMvgjkxfOnARQasqMp/view?usp=sharing) |
 
+---
+
+## 🗄️ Database & SQL Testing
+
+### [MySQL Database Testing — Sakila](https://github.com/ZeyadHatem/mysql-database-testing)
+
+Database testing of **Sakila**, the official MySQL sample database of a DVD rental business, with SQL only.
+
+| | |
+|---|---|
+| **Scope** | Schema, row counts, data integrity (orphans, duplicates), business rules, constraints, triggers and stored functions |
+| **What it shows** | SQL test design, negative tests that must be refused with the exact MySQL error code, defect reporting, CI on a fresh MySQL 8 server |
+| **Results** | **34 SQL test cases** · 28 passing · **5 data defects** found (including 24 payments of 0.00 and a negative customer balance) |
+| **Tools** | MySQL 8 · SQL · Bash · GitHub Actions · Docker |
+| **Video** | [▶ 3-minute walkthrough](https://github.com/ZeyadHatem/mysql-database-testing/blob/main/docs/media/walkthrough.mp4) |
+
+---
+
+## 💼 Work
+
 ### Payment integration testing — Paymob (work)
 
 End-to-end testing of merchant integrations before go-live: cards, mobile wallets, BNPL, subscriptions,
@@ -66,7 +86,8 @@ retries, refunds. *Internal work — not published.* · Postman · Grafana · JI
 - **Automation:** Java, REST Assured, Selenium WebDriver (Page Object Model), TestNG, Allure, Maven
 - **CI/CD:** GitHub Actions, Git & GitHub, Gitleaks
 - **Testing:** Manual, Functional, Integration, Regression, E2E, UAT, Negative & Edge-Case, Mobile, Web & UI/UX
-- **API & Performance:** REST API Testing (Postman), JMeter, SQL, JSON, XML
+- **API & Performance:** REST API Testing (Postman), JMeter, JSON, XML
+- **Database:** MySQL, SQL (JOINs, GROUP BY / HAVING, transactions), schema and constraint testing, data quality checks
 - **Test Process:** Test Plan, RTM, Test Case Design (EP, BVA, Decision Table, State Transition), Bug Reporting, STLC, Agile & Scrum, OWASP Top 10 Awareness
 - **Tools:** Postman, JIRA, Grafana, JMeter
 
