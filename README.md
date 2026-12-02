@@ -13,7 +13,7 @@ running in CI on GitHub Actions.
 
 ### ▶ Meet me in 85 seconds
 
-[![Watch my 85-second intro](media/zeyad-hatem-intro-poster.jpg)](media/zeyad-hatem-intro.mp4)
+https://github.com/user-attachments/assets/6b5fc0cb-a65c-4a66-9eac-4e8834633add
 
 ---
 
@@ -29,7 +29,7 @@ End-to-end automated testing of a **Paymob Egypt payment integration** for a fic
 | **What it shows** | API automation, UI automation on the real checkout and 3D Secure pages, HMAC callback verification, security tests (tampering, auth matrix), CI/CD |
 | **Results** | **96 automated test cases, 100% passing**, running daily on GitHub Actions in about 6 minutes |
 | **Tools** | Java 21 · REST Assured · Selenium · TestNG · Allure · GitHub Actions · Gitleaks |
-| **Video** | [▶ Walkthrough, 5:37](https://github.com/ZeyadHatem/nile-fitness-payment-qa/blob/main/docs/media/walkthrough.mp4) |
+| **Video** | [▶ Walkthrough, 5:37](https://github.com/ZeyadHatem/nile-fitness-payment-qa#walkthrough-video) |
 
 ---
 
@@ -61,7 +61,7 @@ Database testing of **Sakila**, the official MySQL sample database of a DVD rent
 | **What it shows** | SQL test design, negative tests that must be refused with the exact MySQL error code, defect reporting, CI on a fresh MySQL 8 server |
 | **Results** | **34 SQL test cases** · 28 passing · **5 data defects** found (including 24 payments of 0.00 and a negative customer balance) |
 | **Tools** | MySQL 8 · SQL · Bash · GitHub Actions · Docker |
-| **Video** | [▶ Walkthrough, 4:36](https://github.com/ZeyadHatem/mysql-database-testing/blob/main/docs/media/walkthrough.mp4) |
+| **Video** | [▶ Walkthrough, 4:36](https://github.com/ZeyadHatem/mysql-database-testing#walkthrough-video) |
 
 ---
 
