@@ -11,6 +11,10 @@ edge-case testing, API testing with Postman, root-cause analysis through system 
 bug reporting in JIRA. Builds test automation in Java with REST Assured, Selenium and TestNG,
 running in CI on GitHub Actions.
 
+### ▶ Meet me in 85 seconds
+
+[![Watch my 85-second intro](media/zeyad-hatem-intro-poster.jpg)](media/zeyad-hatem-intro.mp4)
+
 ---
 
 ## 🤖 Test Automation
