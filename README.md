@@ -8,16 +8,45 @@
 1.5+ years at **Paymob**, one of Egypt's leading online payment companies, testing live payment
 integrations across web, mobile, and APIs. Experienced in end-to-end, functional, negative, and
 edge-case testing, API testing with Postman, root-cause analysis through system logs, and clear
-bug reporting in JIRA. Currently learning test automation (Selenium, Java).
+bug reporting in JIRA. Builds test automation in Java with REST Assured, Selenium and TestNG,
+running in CI on GitHub Actions.
 
 ---
 
-## Projects
+## 🤖 Test Automation
 
-| Project | What I did | Tools |
-| --- | --- | --- |
-| [**Genie App — Mobile QA**](./genie-app) | Full QA cycle on an Android app: test plan, RTM, functional, API and performance testing, defect reporting. [▶ Demo video](https://drive.google.com/file/d/1yIW4JJjrsfS21NBMvgjkxfOnARQasqMp/view?usp=sharing) | Postman · JMeter · JIRA |
-| **Payment integration testing** (Paymob, work) | End-to-end testing of merchant integrations before go-live — cards, mobile wallets, BNPL, subscriptions, retries, refunds. *Internal work — not published.* | Postman · Grafana · JIRA |
+### [Nile Fitness — Payment QA](https://github.com/ZeyadHatem/nile-fitness-payment-qa)
+
+End-to-end automated testing of a **Paymob Egypt payment integration** for a fictional gym, in Paymob's public test mode.
+
+| | |
+|---|---|
+| **Scope** | 6 payment journeys: checkout (card, wallet, kiosk), payment links, subscriptions, saved card / MOTO, auth / capture, refund / void |
+| **What it shows** | API automation, UI automation on the real checkout and 3D Secure pages, HMAC callback verification, security tests (tampering, auth matrix), CI/CD |
+| **Results** | **96 automated test cases, 100% passing**, running daily on GitHub Actions in about 6 minutes |
+| **Tools** | Java 21 · REST Assured · Selenium · TestNG · Allure · GitHub Actions · Gitleaks |
+| **Video** | [▶ 4-minute walkthrough](https://github.com/ZeyadHatem/nile-fitness-payment-qa/blob/main/docs/media/walkthrough.mp4) |
+
+---
+
+## 🧪 Manual, API & Performance Testing
+
+### [Genie App — Mobile QA](https://github.com/ZeyadHatem/genie-app-qa)
+
+Full QA cycle on an Android app for finding services in Egypt's new cities (AIM Tech internship).
+
+| | |
+|---|---|
+| **Scope** | Authentication, home, search, providers, offers, favorites, profile — 24 requirements in 10 modules |
+| **What it shows** | Test plan, RTM, functional / API / performance test design, reproducible bug reports with evidence |
+| **Results** | **331 test cases** executed (141 functional · 174 API · 16 performance) · **206 defects** logged |
+| **Tools** | Postman · JMeter · JIRA · Android |
+| **Video** | [▶ Project walkthrough](https://drive.google.com/file/d/1yIW4JJjrsfS21NBMvgjkxfOnARQasqMp/view?usp=sharing) |
+
+### Payment integration testing — Paymob (work)
+
+End-to-end testing of merchant integrations before go-live: cards, mobile wallets, BNPL, subscriptions,
+retries, refunds. *Internal work — not published.* · Postman · Grafana · JIRA
 
 ---
 
@@ -34,10 +63,12 @@ bug reporting in JIRA. Currently learning test automation (Selenium, Java).
 
 ## Skills
 
+- **Automation:** Java, REST Assured, Selenium WebDriver (Page Object Model), TestNG, Allure, Maven
+- **CI/CD:** GitHub Actions, Git & GitHub, Gitleaks
 - **Testing:** Manual, Functional, Integration, Regression, E2E, UAT, Negative & Edge-Case, Mobile, Web & UI/UX
-- **API & Data:** REST API Testing (Postman), SQL, JSON, XML
-- **Test Process:** Test Case Design, Test Plan, Bug Reporting, SDLC, STLC, Agile & Scrum, OWASP Top 10 Awareness
-- **Tools & Languages:** Postman, JIRA, Grafana, Git & GitHub, JMeter, Selenium *(learning)*, Java
+- **API & Performance:** REST API Testing (Postman), JMeter, SQL, JSON, XML
+- **Test Process:** Test Plan, RTM, Test Case Design (EP, BVA, Decision Table, State Transition), Bug Reporting, STLC, Agile & Scrum, OWASP Top 10 Awareness
+- **Tools:** Postman, JIRA, Grafana, JMeter
 
 ---
 
